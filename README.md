@@ -2,13 +2,6 @@
 > *"Building products, not just projects."*
 
 ```text
-:c:::cccccccc:::::::::::::::::::::::cc;   ahmad@ahsan
-,loooooooooooooooooooooolllllllllllllll:   -----------
-,looooooooooooooooooooollllllllllllllll:   OS: Windows / Linux
-'loooooooooooooooooooooooooolllllllllll:   Role: BSCS Student @ SZABIST Islamabad
-'ldddddddddddddddooooooooooooolllllllll:   Focus: Full-Stack Development
-'lddddddddddddddddddddooooooooooollllll:   Currently Building: Nimlyx v1
-'cdddddddddddddddddddddddooooooooooolll:   Specialty: Backend & Web Applications
 .cddxxxxxxxxxxxddddddddddddooooooooooolc
 .:dxxxxxxxxxxxxxxdlc:;;lddddddoooooooolc   Languages: Python, JavaScript, C++, C#
 .:dxxxxxxxxxxxxxo;'... .:dddddo:;;;;;;;;   Web: HTML, CSS, Flask, Node.js, Express
@@ -20,10 +13,10 @@
 .'oOOOO000kc'.'''.,:::;....ckkl''''...''   Side Quest: Freelancing
 ..lOOO000Ol'.','..;llll;.. .:ko'''''..'.   Gaming: CS2, Icarus, Elden Ring
 ..lOOO000d;'.','...,;:c,.   .cl,'''...'.   Motto: Analyze. Explore. Discover.
-..cOOO000l''.','.........    .;'.''.....   
+..cOOO000l''.','.........    .;'.''.....
 ..:kOOO0Oc...',.'.........   .,'.'......   Contact
 ..,dxkO0Oc...,,.'.....  ..   ,c'.'..'..   -------
-....',:oo:...,'.''....   .';cxl'.'.';'.   Email: garia2955@gmail.com
+....',:oo:...,'.''....   .';cxl'.'.';;'.   Email: garia2955@gmail.com
 .......';;...,'.''....  ..:OOOl'...';;'.   Portfolio: ahsanbinrauf.com
 ..... ..';'..,..'.....  . .oOkc'...',;'.
 ...cc....,'..''......   .  :xxc.....,,..
